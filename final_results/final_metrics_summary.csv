@@ -1,0 +1,13 @@
+Split,Class,Task,Precision,Recall,mAP50,mAP50_95,Instances
+Validation,Overall,Box,0.897,0.972,0.979,0.83,18471
+Validation,Overall,Mask,0.89,0.965,0.972,0.677,18471
+Validation,BB,Box,0.91,0.965,0.978,0.785,18353
+Validation,BB,Mask,0.896,0.95,0.963,0.57,18353
+Validation,WB,Box,0.885,0.979,0.981,0.876,118
+Validation,WB,Mask,0.885,0.979,0.981,0.784,118
+Test,Overall,Box,0.923,0.898,0.949,0.832,12483
+Test,Overall,Mask,0.912,0.877,0.922,0.541,12483
+Test,BB,Box,0.846,0.85,0.911,0.7,12297
+Test,BB,Mask,0.842,0.824,0.881,0.437,12297
+Test,WB,Box,0.999,0.946,0.986,0.964,186
+Test,WB,Mask,0.983,0.93,0.962,0.644,186

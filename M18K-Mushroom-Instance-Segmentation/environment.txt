@@ -1,0 +1,10 @@
+Python: 3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]
+PyTorch: 2.14.1+cu130
+Torchvision: 0.29.1+cu130
+Ultralytics: 8.4.240
+NumPy: 2.4.6
+Pandas: 2.2.3
+Matplotlib: 3.10.0
+OpenCV: 4.14.0
+Pillow: 13.0.0
+GPU: Tesla T4
